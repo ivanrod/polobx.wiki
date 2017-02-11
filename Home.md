@@ -7,3 +7,10 @@ It uses [Monostate Pattern](http://wiki.c2.com/?MonostatePattern) such that any 
 Inspired by [tur-nr/polymer-redux](https://github.com/tur-nr/polymer-redux) & [flux](https://facebook.github.io/flux/).
 
 You can see an example app [here](https://github.com/ivanrod/polobx-demo-app).
+
+# Table of Contents
+1. [[Introduction|Home]]
+2. [[Get started]]
+3. [[Init Polobx with your stores]]
+4. [[Bind state paths to your element properties| Bind state paths to your element properties]]
+1. [[Dispatch actions]]
