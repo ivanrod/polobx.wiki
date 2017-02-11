@@ -1,5 +1,6 @@
 - [[Introduction|Home]]
 - [[Get started]]
+- [[Create stores]]
 - [[Init Polobx with your stores]]
 - [[Bind state paths to your element properties]]
 - [[Dispatch actions]]
